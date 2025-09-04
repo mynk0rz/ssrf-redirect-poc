@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/internal",
+      "destination": "http://6nuirz6lkvsihmp0uuxiyzz7xy3srif7.oastify.com/exploit",
+      "permanent": false
+    }
+  ]
+}
